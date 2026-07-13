@@ -1,0 +1,11 @@
+flask
+flask-cors
+pymongo
+requests
+beautifulsoup4
+numpy
+pandas
+scipy
+python-dotenv
+playwright
+psutil

@@ -1,0 +1,490 @@
+
+
+   .about-page {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    font-family: Arial, sans-serif;
+  }
+  
+.about-hero {
+  text-align: center;
+  padding: 4rem 1rem;
+}
+
+.about-logo {
+  margin-top: -20px;
+}
+
+.about-logo-img {
+  width: 300px;
+  height: 300px;
+  animation: dino-bounce 3s infinite ease-in-out;
+}
+
+@keyframes dino-bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+.about-title {
+  font-size: 4.8rem;
+  font-weight: 800;
+  margin: 0;
+  color: #EDE6D6;
+}
+
+.about-description {
+  font-size: 1.2rem;
+  color: whitesmoke;
+  max-width: 600px;
+  margin: 0 auto 160px;
+  line-height: 1.6;
+}
+
+/* Large tablets and smaller laptops */
+@media (max-width: 992px) {
+  .about-logo-img {
+    width: 240px;
+    height: 240px;
+  }
+
+  .about-title {
+    font-size: 3.2rem;
+  }
+
+  .about-description {
+    font-size: 1.1rem;
+    margin-bottom: 100px;
+    max-width: 500px;
+  }
+}
+
+/* Tablets */
+@media (max-width: 768px) {
+  .about-logo-img {
+    width: 200px;
+    height: 200px;
+  }
+
+  .about-title {
+    font-size: 2.6rem;
+  }
+
+  .about-description {
+    font-size: 1rem;
+    margin-bottom: 80px;
+    padding: 0 1rem;
+  }
+}
+
+/* Mobile phones */
+@media (max-width: 600px) {
+  .about-hero {
+    padding: 2.5rem 1rem;
+  }
+
+  .about-logo {
+    margin-top: -10px;
+  }
+
+  .about-logo-img {
+    width: 160px;
+    height: 160px;
+  }
+
+  .about-title {
+    font-size: 2rem;
+  }
+
+  .about-description {
+    font-size: 0.95rem;
+    line-height: 1.5;
+    margin-bottom: 60px;
+  }
+}
+
+/* Extra small screens */
+@media (max-width: 400px) {
+  .about-logo-img {
+    width: 130px;
+    height: 130px;
+  }
+
+  .about-title {
+    font-size: 1.6rem;
+  }
+
+  .about-description {
+    font-size: 0.9rem;
+    margin-bottom: 50px;
+  }
+}
+
+  
+  /* Mission Section */
+  .mission-section {
+    display: flex;
+    justify-content: center;
+    padding: 2rem 1rem 10rem;
+  }
+  
+  .mission-card {
+    background: rgba(0, 0, 0, 0.3);    border: 1px solid #ccc;
+    border-radius: 12px;
+    padding: 2rem;
+    max-width: 800px;
+    display: flex;
+    gap: 1.5rem;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  }
+
+  
+  .mission-icon {
+    width: 100px;
+    height: 90px;
+    object-fit: contain;
+    flex-shrink: 0;
+  }
+  
+  .mission-content {
+    flex: 1;
+  }
+  
+  .mission-title {
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin: 0 0 1rem 0;
+  }
+  
+  .mission-content p {
+    margin: 0 0 1rem 0;
+    color: whitesmoke;
+    line-height: 1.6;
+    font-size: 1rem;
+  }
+  
+  /* Responsive */
+  @media (max-width: 768px) {
+    .mission-card {
+      flex-direction: column;
+      text-align: center;
+    }
+    .mission-icon {
+      margin-bottom: 1rem;
+    }
+    .tech-card {
+      flex-direction: column;
+      text-align: center;
+    }
+    .tech-icon {
+      margin-bottom: 1rem;
+    }
+    .crew-card {
+      flex-direction: column;
+      text-align: center;
+    }
+    .crew-icon {
+      margin-bottom: 1rem;
+    }
+    .crew-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+  
+
+
+/* ===========================
+   Base Layout (Desktop Default)
+=========================== */
+
+/* Tech Section */
+.tech-section {
+  display: flex;
+  justify-content: center;
+  padding: 2rem 1rem 15rem;
+}
+
+.tech-card {
+  background: rgba(0, 0, 0, 0.3);  border: 1px solid #ccc;
+  border-radius: 12px;
+  padding: 2rem;
+  max-width: 1000px;
+  width: 100%;
+  display: flex;
+  gap: 1.5rem;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.tech-icon {
+  width: 100px;
+  height: 90px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.tech-content {
+  flex: 1;
+}
+
+.tech-title {
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-bottom: 2rem;
+}
+
+.tech-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+}
+
+.tech-item {
+  background: transparent;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  padding: 1.5rem;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.tech-item h3 {
+  margin: 0.8rem 0 0.4rem;
+  font-size: 1.1rem;
+  font-weight: bold;
+}
+
+.tech-item p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: whitesmoke;
+}
+
+.tech-logo {
+  width: 50px;
+  height: 50px;
+  object-fit: contain;
+}
+
+
+/* Crew Section */
+.crew-section {
+  display: flex;
+  justify-content: center;
+  padding: 2rem 1rem 4rem;
+}
+
+.crew-card {
+  background: rgba(0, 0, 0, 0.3);  border: 1px solid #ccc;
+  border-radius: 12px;
+  padding: 2rem;
+  max-width: 1000px;
+  width: 100%;
+  display: flex;
+  gap: 1.5rem;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.crew-icon {
+  width: 100px;
+  height: 90px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.crew-content {
+  flex: 1;
+}
+
+.crew-title {
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-bottom: 2rem;
+}
+
+.crew-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+}
+
+.member {
+  background: #EDE6D6;
+  border: 1px solid #ccc;
+  border-radius: 16px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 6px 6px 15px rgba(0,0,0,0.2);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.member:hover {
+  transform: translateY(-8px);
+  box-shadow: 10px 10px 20px rgba(0,0,0,0.3);
+}
+
+.member img {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 15px;
+  border: 4px solid #f68b4f;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.member img:hover {
+  transform: scale(1.08);
+  box-shadow: 0 0 15px #f68b4f, 0 0 30px #f6d54f;
+}
+
+.member h3 {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: #363535;
+}
+
+.member .role {
+  display: inline-block;
+  margin-bottom: 15px;
+  padding: 6px 14px;
+  background: #f68b4f;
+  color: #fff;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.member p {
+  flex-grow: 1;
+  color: #444;
+  line-height: 1.6;
+}
+
+.member-socials {
+  margin-top: auto;
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+}
+
+.member-socials a img {
+  width: 28px;
+  height: 28px;
+  filter: grayscale(100%);
+  transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+.member-socials a img:hover {
+  transform: scale(1.2);
+  filter: grayscale(0%);
+}
+
+@keyframes riseIn {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.member { animation: riseIn 0.6s ease forwards; }
+
+
+/* ===========================
+   Responsive Breakpoints
+=========================== */
+
+/* Tablets and small laptops */
+@media (max-width: 992px) {
+  .tech-card,
+  .crew-card {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .tech-icon,
+  .crew-icon {
+    width: 80px;
+    height: 70px;
+  }
+
+  .tech-title,
+  .crew-title {
+    font-size: 1.6rem;
+  }
+
+  .crew-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .tech-grid {
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  }
+}
+
+/* Mobile devices */
+@media (max-width: 600px) {
+  .tech-section,
+  .crew-section {
+    padding: 1.5rem 0.5rem 6rem;
+  }
+
+  .tech-card,
+  .crew-card {
+    padding: 1.2rem;
+    gap: 1rem;
+  }
+
+  .tech-title,
+  .crew-title {
+    font-size: 1.4rem;
+    margin-bottom: 1rem;
+  }
+
+  .tech-item {
+    padding: 1rem;
+  }
+
+  .member img {
+    width: 120px;
+    height: 120px;
+  }
+
+  .member h3 {
+    font-size: 1rem;
+  }
+
+  .member .role {
+    font-size: 12px;
+    padding: 4px 10px;
+  }
+
+  .member p {
+    font-size: 0.85rem;
+  }
+
+  .member-socials a img {
+    width: 24px;
+    height: 24px;
+  }
+}
+
+/* Extra small screens (under 400px) */
+@media (max-width: 400px) {
+  .tech-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .tech-title,
+  .crew-title {
+    font-size: 1.2rem;
+  }
+
+  .member img {
+    width: 100px;
+    height: 100px;
+  }
+}
+

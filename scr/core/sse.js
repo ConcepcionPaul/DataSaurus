@@ -1,0 +1,1 @@
+export function connect(onMessage){ const es = new EventSource('/api/stream'); es.onmessage = e=>{ try{ onMessage(JSON.parse(e.data)); }catch(err){} }; return es; }

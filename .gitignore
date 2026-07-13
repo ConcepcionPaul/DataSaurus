@@ -1,0 +1,4 @@
+.env
+backend/data/*.pkl
+backend/*/_pycache_/*
+backend/__pycache__

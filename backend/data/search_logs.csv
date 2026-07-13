@@ -1,0 +1,53 @@
+query,processed_query,tokens,results_count,results_total,search_time,page,timestamp
+trex,tyrannosaurus rex,tyrannosaurus rex,461,461,6.601341724395752,1,2025-10-06T09:53:47.659504Z
+trex,tyrannosaurus rex,tyrannosaurus rex,461,461,6.539963245391846,1,2025-10-06T09:53:54.562752Z
+trex,tyrannosaurus rex,tyrannosaurus rex,461,461,7.005180358886719,1,2025-10-06T09:54:08.406501Z
+trex,tyrannosaurus rex,tyrannosaurus rex,461,461,6.883317232131958,1,2025-10-06T09:54:37.147823Z
+trex,tyrannosaurus rex,tyrannosaurus rex,461,461,7.840360403060913,1,2025-10-06T09:54:43.150415Z
+trex,tyrannosaurus rex,tyrannosaurus rex,461,461,7.6127800941467285,1,2025-10-06T09:54:44.115426Z
+trex,tyrannosaurus rex,tyrannosaurus rex,461,461,7.266671657562256,1,2025-10-06T09:54:44.900171Z
+triceratopa,triceratopa,triceratopa,507,507,6.946417808532715,1,2025-10-06T10:37:15.987442Z
+triceratops,triceratops,triceratops,507,507,6.795051574707031,1,2025-10-06T10:37:18.637835Z
+triceratops,triceratops,triceratops,507,507,6.695957183837891,1,2025-10-06T10:37:20.109582Z
+triceratops,triceratops,triceratops,507,507,6.599122524261475,1,2025-10-06T10:37:28.932777Z
+triceratops feathers,triceratops feathers,triceratops feathers,507,507,6.902419567108154,1,2025-10-06T10:37:31.601227Z
+triceratops,triceratops,triceratops,507,507,6.999415159225464,1,2025-10-06T10:37:36.545313Z
+what is raptor,raptor,raptor,507,507,6.686046361923218,1,2025-10-06T10:38:07.281132Z
+what is raptor,raptor,raptor,507,507,6.79707932472229,1,2025-10-06T10:38:09.366740Z
+what is tree,tree,tree,507,507,7.503399848937988,1,2025-10-06T10:47:36.625821Z
+what is trex,tyrannosaurus rex,tyrannosaurus rex,507,507,7.445911407470703,1,2025-10-06T10:47:39.815410Z
+what is trex,tyrannosaurus rex,tyrannosaurus rex,507,507,7.2796690464019775,1,2025-10-06T10:47:43.396317Z
+tyrannosaurus rex,tyrannosaurus rex,tyrannosaurus rex,93,93,2.049933433532715,1,2025-10-06T11:44:46.382264Z
+fossils,fossils,fossils,93,93,1.977783441543579,1,2025-10-06T11:44:57.556962Z
+dino,dino,dino,103,103,2.4024851322174072,1,2025-10-06T12:29:21.597167Z
+dino,dino,dino,103,103,2.2805516719818115,1,2025-10-06T12:29:23.501408Z
+cretaceous period,cretaceous period,cretaceous period,521,521,6.602535963058472,1,2025-10-10T11:47:17.780683Z
+cretaceous period,cretaceous period,cretaceous period,521,521,5.931044101715088,1,2025-10-10T11:47:36.248199Z
+cretaceous period,cretaceous period,cretaceous period,521,521,5.873305082321167,1,2025-10-10T11:47:38.860068Z
+alien,alien,alien,521,521,6.5382163524627686,1,2025-10-10T11:47:52.282348Z
+trex,tyrannosaurus rex,tyrannosaurus rex,521,521,6.4451680183410645,1,2025-10-10T11:55:06.473952Z
+trex,tyrannosaurus rex,tyrannosaurus rex,521,521,6.4197657108306885,1,2025-10-10T11:55:09.088445Z
+tricerastops,tricerastops,tricerastops,521,521,6.27810263633728,1,2025-10-10T11:55:26.212384Z
+trex,tyrannosaurus rex,tyrannosaurus rex,624,624,8.900514602661133,1,2025-10-10T12:53:26.868271Z
+trex,tyrannosaurus rex,tyrannosaurus rex,0,0,news,9.227754592895508,1,2025-10-10T12:53:30.887544Z
+trex,tyrannosaurus rex,tyrannosaurus rex,624,624,8.64717149734497,1,2025-10-10T12:53:31.154757Z
+trex,tyrannosaurus rex,tyrannosaurus rex,0,0,news,8.377158641815186,1,2025-10-10T12:53:44.866471Z
+trex,tyrannosaurus rex,tyrannosaurus rex,8,8,images,9.799105167388916,1,2025-10-10T12:55:42.470071Z
+tyrannosaurus rex,tyrannosaurus rex,tyrannosaurus rex,8,8,images,9.318310976028442,1,2025-10-10T13:19:37.214100Z
+tyrannosaurus rex,tyrannosaurus rex,tyrannosaurus rex,8,8,images,8.848334789276123,1,2025-10-10T13:20:02.456781Z
+tyrannosaurus rex,tyrannosaurus rex,tyrannosaurus rex,624,624,9.67201018333435,1,2025-10-10T13:20:06.236850Z
+tyrannosaurus rex,tyrannosaurus rex,tyrannosaurus rex,0,0,news,8.396639347076416,1,2025-10-10T13:20:18.298364Z
+tyrannosaurus rex,tyrannosaurus rex,tyrannosaurus rex,8,8,images,8.607396125793457,1,2025-10-10T13:20:39.567094Z
+tyrannosaurus rex,tyrannosaurus rex,tyrannosaurus rex,8,8,images,8.570615530014038,1,2025-10-10T13:29:47.125919Z
+tyrannosaurus rex,tyrannosaurus rex,tyrannosaurus rex,624,624,8.399475812911987,1,2025-10-10T13:31:44.143371Z
+tyrannosaurus rex,tyrannosaurus rex,tyrannosaurus rex,8,8,images,8.29738736152649,1,2025-10-10T13:31:59.988678Z
+triceratops skeleton,triceratops skeleton,triceratops skeleton,624,624,9.119847297668457,1,2025-10-10T13:32:19.256943Z
+triceratops skeleton,triceratops skeleton,triceratops skeleton,8,8,images,9.175657510757446,1,2025-10-10T13:33:34.814221Z
+trex found,tyrannosaurus rex found,tyrannosaurus rex found,8,8,images,8.196789979934692,1,2025-10-10T13:34:20.980876Z
+trex,tyrannosaurus rex,tyrannosaurus rex,624,624,8.962746381759644,1,2025-10-10T13:36:22.923460Z
+trex,tyrannosaurus rex,tyrannosaurus rex,8,8,images,9.317790746688843,1,2025-10-10T13:36:25.228372Z
+trex,tyrannosaurus rex,tyrannosaurus rex,624,624,9.099241018295288,1,2025-10-10T13:36:38.590305Z
+triceratops skeleton,triceratops skeleton,triceratops skeleton,722,722,12.135306119918823,1,2025-10-10T14:11:19.064906Z
+triceratops skeleton,triceratops skeleton,triceratops skeleton,722,722,11.781378984451294,1,2025-10-10T14:11:21.672129Z
+stegasours,stegasours,stegasours,722,722,15.132764101028442,1,2025-10-10T14:20:24.986621Z
+stegasours,stegasours,stegasours,722,722,14.69559907913208,1,2025-10-10T14:20:28.668671Z
